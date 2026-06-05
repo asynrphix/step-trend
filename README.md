@@ -8,7 +8,7 @@ React ve Vite ile geliştirilmiş, ayakkabı kategorilerine göre filtreleme, se
 
 | Ana Sayfa | Sepet | Kategori Filtresi |
 |---|---|---|
-| ![](screenshots/1.png) | ![](screenshots/2.png) | ![](screenshots/3.png) |
+| ![](screenshots/1.PNG) | ![](screenshots/2.PNG) | ![](screenshots/3.PNG) |
 
 ---
 
